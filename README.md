@@ -34,12 +34,28 @@ Besides programming, I enjoy learning about:
 ![C](https://skillicons.dev/icons?i=c)
 
 ## 🔧 Tools
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![VSCode](https://skillicons.dev/icons?i=vscode)
-![Linux](https://skillicons.dev/icons?i=linux)
-![Windows](https://skillicons.dev/icons?i=windows)
-![Obsidian](https://skillicons.dev/icons?i=obsidian)
+<!-- New repository: https://builder.syvixor.com/ from repo https://github.com/syvixor/skills-icons/tree/main -->
+![Git](https://skills.syvixor.com/api/icons?i=git)
+![GitHub](https://skills.syvixor.com/api/icons?i=github)
+![VSCode](https://skills.syvixor.com/api/icons?i=vscode)
+![Linux](https://skills.syvixor.com/api/icons?i=linux)
+![Obsidian](https://skills.syvixor.com/api/icons?i=obsidian)
+![Ubuntu](https://skills.syvixor.com/api/icons?i=ubuntu)
+![Bash](https://skills.syvixor.com/api/icons?i=bash)
+![Brave](https://skills.syvixor.com/api/icons?i=brave)
+![Codeforces](https://skills.syvixor.com/api/icons?i=codeforces)
+![Codechef](https://skills.syvixor.com/api/icons?i=codechef)
+![Codewars](https://skills.syvixor.com/api/icons?i=codewars)
+![GNU](https://skills.syvixor.com/api/icons?i=gnu)
+![GNOME](https://skills.syvixor.com/api/icons?i=gnome)
+![HackerRank](https://skills.syvixor.com/api/icons?i=hackerrank)
+![LeetCode](https://skills.syvixor.com/api/icons?i=leetcode)
+![Proton](https://skills.syvixor.com/api/icons?i=proton)
+![StackOverflow](https://skills.syvixor.com/api/icons?i=stackoverflow)
+![Termux](https://skills.syvixor.com/api/icons?i=termux)
+![VirtualBox](https://skills.syvixor.com/api/icons?i=virtualbox)
+
+
 
 ## ✉️ Contact Me
 
