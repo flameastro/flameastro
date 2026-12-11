@@ -8,69 +8,87 @@
 
 </div>
 
----
-
-## 👤 About Me
-
-Hi, I'm **Flame** 👋
-
-I'm 16 years old and I'm from Brazil 🇧🇷.
-
-I've been coding since I was 12. I currently know **HTML, CSS, JavaScript, Python, and React**, and I'm interested in **low-level programming, cybersecurity, pentesting and security in general.
-
-### 🌱 Interests
-
-Besides programming, I enjoy learning about:
-- 🔐 Cybersecurity, logic, and problem solving
-- ✝️ Religious traditions such as Christianity, Buddhism, and Hinduism
+### `$ whoami`
+```txt
+> Just someone curious about what happens under the hood
+```
 
 ---
 
-## 🚀 Stack
+### `$ cat about.yaml`
+
+```yaml
+user: flame
+location: Brazil
+
+interests:
+  - cybersecurity
+  - low-level development
+  - Linux
+  - open source
+```
+
+### `$ ls languages/`
+
 ![HTML](https://skillicons.dev/icons?i=html)
 ![CSS](https://skillicons.dev/icons?i=css)
 ![JavaScript](https://skillicons.dev/icons?i=js)
 ![Python](https://skillicons.dev/icons?i=python)
 ![C](https://skillicons.dev/icons?i=c)
 
-## 🔧 Tools
-<!-- New repository: https://builder.syvixor.com/ from repo https://github.com/syvixor/skills-icons/tree/main -->
+### `$ ls tools/`
+
+![Linux](https://skills.syvixor.com/api/icons?i=linux)
+![Ubuntu](https://skills.syvixor.com/api/icons?i=ubuntu)
+![Bash](https://skills.syvixor.com/api/icons?i=bash)
+![GNOME](https://skills.syvixor.com/api/icons?i=gnome)
+![GNU](https://skills.syvixor.com/api/icons?i=gnu)
+
 ![Git](https://skills.syvixor.com/api/icons?i=git)
 ![GitHub](https://skills.syvixor.com/api/icons?i=github)
 ![VSCode](https://skills.syvixor.com/api/icons?i=vscode)
-![Linux](https://skills.syvixor.com/api/icons?i=linux)
 ![Obsidian](https://skills.syvixor.com/api/icons?i=obsidian)
-![Ubuntu](https://skills.syvixor.com/api/icons?i=ubuntu)
-![Bash](https://skills.syvixor.com/api/icons?i=bash)
 ![Brave](https://skills.syvixor.com/api/icons?i=brave)
-![Codeforces](https://skills.syvixor.com/api/icons?i=codeforces)
-![Codechef](https://skills.syvixor.com/api/icons?i=codechef)
-![Codewars](https://skills.syvixor.com/api/icons?i=codewars)
-![GNU](https://skills.syvixor.com/api/icons?i=gnu)
-![GNOME](https://skills.syvixor.com/api/icons?i=gnome)
-![HackerRank](https://skills.syvixor.com/api/icons?i=hackerrank)
-![LeetCode](https://skills.syvixor.com/api/icons?i=leetcode)
-![Proton](https://skills.syvixor.com/api/icons?i=proton)
-![StackOverflow](https://skills.syvixor.com/api/icons?i=stackoverflow)
+![Firefox](https://skills.syvixor.com/api/icons?i=firefox)
 ![Termux](https://skills.syvixor.com/api/icons?i=termux)
 ![VirtualBox](https://skills.syvixor.com/api/icons?i=virtualbox)
 
+### `$ ls platforms/`
 
+![Codeforces](https://skills.syvixor.com/api/icons?i=codeforces)
+![CodeChef](https://skills.syvixor.com/api/icons?i=codechef)
+![Codewars](https://skills.syvixor.com/api/icons?i=codewars)
+![HackerRank](https://skills.syvixor.com/api/icons?i=hackerrank)
+![LeetCode](https://skills.syvixor.com/api/icons?i=leetcode)
+![StackOverflow](https://skills.syvixor.com/api/icons?i=stackoverflow)
 
-## ✉️ Contact Me
+### `$ ls projects/`
+[![Logica](https://gitshine.com/repo/flameastro/Logica?theme=dark)](https://github.com/flameastro/Logica)
+[![Ghost Fly](https://gitshine.com/repo/flameastro/Ghost-Fly?theme=dark)](https://github.com/flameastro/Ghost-Fly)
+[![Programming Exercises](https://gitshine.com/repo/flameastro/programming-exercises?theme=dark)](https://github.com/flameastro/programming-exercises)
+[![Password Generator](https://gitshine.com/repo/flameastro/password-generator?theme=dark)](https://github.com/flameastro/password-generator)
 
+### `$ cat contact.txt`
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:flameastrogithub@gmail.com)
+```txt
+flameastrogithub@gmail.com
+```
 
 </div>
+
+---
 
 <div align="center">
 
 <details>
-<summary><b>📊 GitHub Stats</b></summary>
+<summary><b>📊 Stats</b></summary>
 
 <br>
+
+<a href="https://github.com/flameastro/">
+  <img src="https://gitbanners.com/flameastro.svg"/>
+</a>
 
 <!--
 Has moved from
@@ -95,12 +113,11 @@ https://github.com/stats-organization/github-stats-extended
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/flameastro/flameastro/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/flameastro/flameastro/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/flameastro/flameastro/output/github-contribution-grid-snake.svg" />
+
+  [![flameastro's contribution snake](https://gitshine.com/card/flameastro?theme=dark&layout=snake)](https://gitshine.com/stats/flameastro)
 </picture>
 
 <br><br>
-
-<img src="./profile-3d-contrib/profile-night-green.svg" />
 
 </details>
 
@@ -115,8 +132,7 @@ https://github.com/stats-organization/github-stats-extended
 
 <details>
 <summary><strong>🎬 My Favorite Assets</strong></summary>
-
-<img src="assets/gifs/awesome-octocat.gif">
+<img src="assets/gifs/beautiful-world.gif">
 
 <img src="assets/gifs/chill-ball-playing.gif">
 
@@ -124,13 +140,15 @@ https://github.com/stats-organization/github-stats-extended
 
 <img src="assets/gifs/chill-house.gif">
 
-<img src="assets/gifs/computer.gif">
+<img src="assets/gifs/christmas.gif">
 
 <img src="assets/gifs/late-chill-guy-coding.gif">
 
 <img src="assets/gifs/mario.gif">
 
 <img src="assets/gifs/robot-accessing-computer.gif">
+
+<img src="assets/gifs/robot-playing-video-game.gif">
 
 <img src="assets/gifs/robot-working.gif">
 
@@ -139,14 +157,6 @@ https://github.com/stats-organization/github-stats-extended
 <img src="assets/gifs/switch-colors.gif">
 
 <img src="assets/gifs/terminal.gif">
-
-<img src="assets/gifs/tired-guy.gif">
-
-<img src="assets/gifs/christmas.gif">
-
-<img src="assets/gifs/robot-playing-video-game.gif">
-
-<img src="assets/gifs/beautiful-world.gif">
 
 </details>
 </div>
