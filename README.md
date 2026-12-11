@@ -63,10 +63,20 @@ interests:
 ![StackOverflow](https://skills.syvixor.com/api/icons?i=stackoverflow)
 
 ### `$ ls projects/`
-[![Logica](https://gitshine.com/repo/flameastro/Logica?theme=dark)](https://github.com/flameastro/Logica)
-[![Ghost Fly](https://gitshine.com/repo/flameastro/Ghost-Fly?theme=dark)](https://github.com/flameastro/Ghost-Fly)
-[![Programming Exercises](https://gitshine.com/repo/flameastro/programming-exercises?theme=dark)](https://github.com/flameastro/programming-exercises)
-[![Password Generator](https://gitshine.com/repo/flameastro/password-generator?theme=dark)](https://github.com/flameastro/password-generator)
+<p>
+  <a href="https://github.com/flameastro/Logica">
+    <img src="https://gitshine.com/repo/flameastro/Logica?theme=dark" width="500">
+  </a>
+  <a href="https://github.com/flameastro/Ghost-Fly">
+    <img src="https://gitshine.com/repo/flameastro/Ghost-Fly?theme=dark" width="500">
+  </a>
+  <a href="https://github.com/flameastro/programming-exercises">
+    <img src="https://gitshine.com/repo/flameastro/programming-exercises?theme=dark" width="500">
+  </a>
+  <a href="https://github.com/flameastro/password-generator">
+    <img src="https://gitshine.com/repo/flameastro/password-generator?theme=dark" width="500">
+  </a>
+</p>
 
 ### `$ cat contact.txt`
 <div align="center">
